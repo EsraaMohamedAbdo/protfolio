@@ -1,0 +1,65 @@
+
+        /* --- تخصيص الألوان (Purple Theme) --- */
+        :root {
+            --main-color: #6e57e0;
+            --main-color-hover: #5a43cb;
+            --bg-color: #ffffff;
+            --text-color: #242329;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            color: var(--text-color);
+            overflow-x: hidden; /* لمنع ظهور شريط تمرير عرضي أثناء الحركة */
+        }
+   
+   
+        
+        /* تعديل بوتستراب ليناسب اللون البنفسجي */
+        .text-purple { color: var(--main-color) !important; }
+        .bg-purple { background-color: var(--main-color) !important; color: white; }
+        
+        .btn-primary {
+            background-color: var(--main-color);
+            border-color: var(--main-color);
+        }
+        .btn-primary:hover {
+            background-color: var(--main-color-hover);
+            border-color: var(--main-color-hover);
+        }
+
+        .nav-link.active { color: var(--main-color) !important; font-weight: 600; }
+        .nav-link:hover { color: var(--main-color); }
+
+        /* تنسيق شكل الـ Blob في الصفحة الرئيسية */
+        .home-blob { width: 300px; fill: var(--main-color); }
+        
+        /* تنسيق الأكورديون (Skills) */
+        .accordion-button:not(.collapsed) {
+            background-color: #f2f0ff;
+            color: var(--main-color);
+        }
+        .accordion-button:focus { box-shadow: none; }
+
+        /* تنسيق التايم لاين (Qualification) */
+        .qualification-data {
+            position: relative;
+            padding-left: 20px;
+            border-left: 2px solid var(--main-color);
+            margin-bottom: 20px;
+        }
+        .qualification-data::before {
+            content: '';
+            position: absolute;
+            left: -7px; top: 0;
+            width: 12px; height: 12px;
+            background: var(--main-color);
+            border-radius: 50%;
+        }
+
+        /* تنسيق الكروت */
+        .service-card { transition: 0.3s; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+ 
+
+
